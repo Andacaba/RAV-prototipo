@@ -1,0 +1,171 @@
+/* ---------- FUENTE Y AJUSTES GENERALES ---------- */
+body {
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #222;
+    margin: 0;
+}
+
+h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    color: black;
+    text-decoration: underline;
+}
+
+p {
+    margin-bottom: 1.2rem;
+}
+
+/* ---------- TÍTULO PRINCIPAL ---------- */
+.titulo {
+    background-image: url(aAlimentacion.webp);
+    background-size: 100% 325%;
+    background-position: 50% 35%;
+    background-repeat: no-repeat;
+    padding: 2.5rem 0;
+    text-align: center;
+}
+
+.titulo h1 {
+    font-size: 3rem;
+    margin: 0;
+    color: white;
+    text-shadow:
+        -2px -2px 0 black,
+        2px -2px 0 black,
+        -2px 2px 0 black,
+        2px 2px 0 black;
+}
+
+/* ---------- CONTENEDOR GENERAL ---------- */
+.contenido {
+    display: flex;
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(#DECBBD, #f8f3f0);
+}
+
+/* ---------- COLUMNA PRINCIPAL ---------- */
+.informacion {
+    flex: 1;
+}
+
+/* Fondos alternados igual que el ejemplo */
+.informacion section:nth-of-type(odd) {
+    background: #ffffff;
+}
+
+.informacion section:nth-of-type(even) {
+    background: #a58f80c2;
+}
+
+.informacion section {
+    padding: 15px 20px;
+    box-sizing: border-box;
+}
+
+/* Publicación */
+.post {
+    border: 2px solid black;
+    border-radius: 6px;
+    margin: 3rem;
+    padding: 1rem;
+    background: #f8f3f0;
+    width: 85%;
+    margin-bottom: 1rem;
+}
+
+/* Comentario */
+.comment-box {
+    width: 70%;
+    margin: 0.5rem;
+    padding: 0.7rem;
+    border: 2px solid black;
+    font-size: 1rem;
+    border-radius: 6px;
+    background: #f8f3f0;
+}
+
+/* ---------- SIDEBAR COMPLETO (logo separado) ---------- */
+
+aside {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Bloque exclusivo para el logo */
+.logo-box {
+    width: 250px;
+    background-color: #f8f3f0;
+    display: flex;
+    justify-content: center;
+    padding: 1.2rem 0;
+    box-sizing: border-box;
+    border-radius: 100px;
+}
+
+.logo-box img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+}
+
+/* Barra derecha */
+.container {
+    width: 250px;
+    height: calc(100vh - 220px); /* resta el bloque del logo */
+    background-color: #f8f3f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 1rem;
+    box-sizing: border-box;
+    overflow-y: auto;
+    border-radius: 15px;
+}
+
+/* Botones estilo ejemplo */
+.btn {
+    display: inline-block;
+    background: #b9a18f;
+    color: white;
+    padding: 12px;
+    width: 130px;
+    text-align: center;
+    border-radius: 6px;
+    margin: 0.5rem 0;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.btn:hover {
+    background: #9b826e;
+}
+
+/* Mini menú */
+.mini-nav {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.mini-nav .btn {
+    width: 150px;
+}
+
+/* Botones de secciones */
+.secciones-btn {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.secciones-btn .btn {
+    width: 150px;
+}
+/*, #
